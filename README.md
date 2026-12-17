@@ -38,17 +38,15 @@ Key components include:
 
 1. Launch the game and enter a level.
 2. Interact with the geometric puzzle pieces.
-3. Rotate pieces until they reach their correct orientations.
+3. Move and Rotate pieces until they reach their correct orientations.
 4. Complete the puzzle by correctly positioning all required pieces.
 5. Unlock the exit and proceed to the next level.
 
 ## Installation & Setup
 
 1. Clone or download this repository.
-2. Open Unity Hub.
-3. Select **Add Project** and navigate to the downloaded project folder.
-4. Open the project using a compatible Unity version.
-5. Open the main game scene and press Play.
+2. Open exe file
+3. play on windows
 
 ## Future Improvements
 
